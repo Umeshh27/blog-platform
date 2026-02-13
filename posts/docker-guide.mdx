@@ -1,0 +1,25 @@
+---
+title: 'Dockerizing Your App'
+date: '2023-10-29'
+author: 'John Smith'
+tags: ['Docker', 'DevOps']
+excerpt: 'A guide to containerizing Node.js applications.'
+---
+
+# Docker Basics
+
+Docker allows you to package your application with all its dependencies into a standardized unit called a container.
+
+## Key Concepts
+
+1. **Dockerfile**: Specifically instructions to build the image.
+2. **Image**: Read-only template.
+3. **Container**: Runnable instance of an image.
+
+```dockerfile
+FROM node:18-alpine
+WORKDIR /app
+COPY . .
+RUN npm install
+CMD ["npm", "start"]
+```

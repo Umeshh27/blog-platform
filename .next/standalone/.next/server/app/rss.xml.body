@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="UTF-8"?><rss xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title><![CDATA[My Tech Blog]]></title>
+        <description><![CDATA[Exploring web development, Docker, and Next.js.]]></description>
+        <link>http://localhost:3000</link>
+        <generator>RSS for Node</generator>
+        <lastBuildDate>Fri, 13 Feb 2026 15:29:34 GMT</lastBuildDate>
+        <atom:link href="http://localhost:3000/rss.xml" rel="self" type="application/rss+xml"/>
+        <pubDate>Fri, 13 Feb 2026 15:29:34 GMT</pubDate>
+        <copyright><![CDATA[All rights reserved 2026, My Tech Blog]]></copyright>
+        <language><![CDATA[en]]></language>
+        <item>
+            <title><![CDATA[Dummy Post 15]]></title>
+            <description><![CDATA[This is dummy post number 15 for pagination testing.]]></description>
+            <link>http://localhost:3000/posts/dummy-post-15</link>
+            <guid isPermaLink="true">http://localhost:3000/posts/dummy-post-15</guid>
+            <dc:creator><![CDATA[Bot]]></dc:creator>
+            <pubDate>Wed, 15 Nov 2023 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Dummy Post 14]]></title>
+            <description><![CDATA[This is dummy post number 14 for pagination testing.]]></description>
+            <link>http://localhost:3000/posts/dummy-post-14</link>
+            <guid isPermaLink="true">http://localhost:3000/posts/dummy-post-14</guid>
+            <dc:creator><![CDATA[Bot]]></dc:creator>
+            <pubDate>Tue, 14 Nov 2023 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Dummy Post 13]]></title>
+            <description><![CDATA[This is dummy post number 13 for pagination testing.]]></description>
+            <link>http://localhost:3000/posts/dummy-post-13</link>
+            <guid isPermaLink="true">http://localhost:3000/posts/dummy-post-13</guid>
+            <dc:creator><![CDATA[Bot]]></dc:creator>
+            <pubDate>Mon, 13 Nov 2023 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Dummy Post 12]]></title>
+            <description><![CDATA[This is dummy post number 12 for pagination testing.]]></description>
+            <link>http://localhost:3000/posts/dummy-post-12</link>
+            <guid isPermaLink="true">http://localhost:3000/posts/dummy-post-12</guid>
+            <dc:creator><![CDATA[Bot]]></dc:creator>
+            <pubDate>Sun, 12 Nov 2023 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Dummy Post 11]]></title>
+            <description><![CDATA[This is dummy post number 11 for pagination testing.]]></description>
+            <link>http://localhost:3000/posts/dummy-post-11</link>
+            <guid isPermaLink="true">http://localhost:3000/posts/dummy-post-11</guid>
+            <dc:creator><![CDATA[Bot]]></dc:creator>
+            <pubDate>Sat, 11 Nov 2023 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Dummy Post 10]]></title>
+            <description><![CDATA[This is dummy post number 10 for pagination testing.]]></description>
+            <link>http://localhost:3000/posts/dummy-post-10</link>
+            <guid isPermaLink="true">http://localhost:3000/posts/dummy-post-10</guid>
+            <dc:creator><![CDATA[Bot]]></dc:creator>
+            <pubDate>Fri, 10 Nov 2023 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Dummy Post 9]]></title>
+            <description><![CDATA[This is dummy post number 9 for pagination testing.]]></description>
+            <link>http://localhost:3000/posts/dummy-post-9</link>
+            <guid isPermaLink="true">http://localhost:3000/posts/dummy-post-9</guid>
+            <dc:creator><![CDATA[Bot]]></dc:creator>
+            <pubDate>Thu, 09 Nov 2023 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Dummy Post 8]]></title>
+            <description><![CDATA[This is dummy post number 8 for pagination testing.]]></description>
+            <link>http://localhost:3000/posts/dummy-post-8</link>
+            <guid isPermaLink="true">http://localhost:3000/posts/dummy-post-8</guid>
+            <dc:creator><![CDATA[Bot]]></dc:creator>
+            <pubDate>Wed, 08 Nov 2023 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Dummy Post 7]]></title>
+            <description><![CDATA[This is dummy post number 7 for pagination testing.]]></description>
+            <link>http://localhost:3000/posts/dummy-post-7</link>
+            <guid isPermaLink="true">http://localhost:3000/posts/dummy-post-7</guid>
+            <dc:creator><![CDATA[Bot]]></dc:creator>
+            <pubDate>Tue, 07 Nov 2023 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Dummy Post 6]]></title>
+            <description><![CDATA[This is dummy post number 6 for pagination testing.]]></description>
+            <link>http://localhost:3000/posts/dummy-post-6</link>
+            <guid isPermaLink="true">http://localhost:3000/posts/dummy-post-6</guid>
+            <dc:creator><![CDATA[Bot]]></dc:creator>
+            <pubDate>Mon, 06 Nov 2023 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[SEO Best Practices]]></title>
+            <description><![CDATA[Optimize your site for search engines.]]></description>
+            <link>http://localhost:3000/posts/seo-tips</link>
+            <guid isPermaLink="true">http://localhost:3000/posts/seo-tips</guid>
+            <dc:creator><![CDATA[SEO Guru]]></dc:creator>
+            <pubDate>Sun, 05 Nov 2023 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[The Magic of MDX]]></title>
+            <description><![CDATA[Writing JSX in Markdown for rich content experiences.]]></description>
+            <link>http://localhost:3000/posts/mdx-magic</link>
+            <guid isPermaLink="true">http://localhost:3000/posts/mdx-magic</guid>
+            <dc:creator><![CDATA[Bob Brown]]></dc:creator>
+            <pubDate>Wed, 01 Nov 2023 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Styling with Tailwind CSS]]></title>
+            <description><![CDATA[Utility-first CSS framework for rapid UI development.]]></description>
+            <link>http://localhost:3000/posts/tailwind-css</link>
+            <guid isPermaLink="true">http://localhost:3000/posts/tailwind-css</guid>
+            <dc:creator><![CDATA[Alice Johnson]]></dc:creator>
+            <pubDate>Mon, 30 Oct 2023 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Dockerizing Your App]]></title>
+            <description><![CDATA[A guide to containerizing Node.js applications.]]></description>
+            <link>http://localhost:3000/posts/docker-guide</link>
+            <guid isPermaLink="true">http://localhost:3000/posts/docker-guide</guid>
+            <dc:creator><![CDATA[John Smith]]></dc:creator>
+            <pubDate>Sun, 29 Oct 2023 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Getting Started with Next.js]]></title>
+            <description><![CDATA[Learn the basics of Next.js and how it differs from Create React App.]]></description>
+            <link>http://localhost:3000/posts/getting-started</link>
+            <guid isPermaLink="true">http://localhost:3000/posts/getting-started</guid>
+            <dc:creator><![CDATA[Jane Doe]]></dc:creator>
+            <pubDate>Sat, 28 Oct 2023 00:00:00 GMT</pubDate>
+        </item>
+    </channel>
+</rss>
